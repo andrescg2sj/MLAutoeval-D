@@ -34,7 +34,27 @@ import os
 from tqdm import tqdm
 from typing import *
 
+# modifications
+import re
+
 ###############################################################################
+
+
+#################
+# PARSE HELPERS #
+#################
+
+
+CRITERIA_PATTERN = r"(\d)|\((\d+)\)"
+
+def parse_criteria(text):
+    items = []
+    while match := re.search(CRITERIA_PATTERN, text):
+        #print("Matched:", match.group(0))
+        items.append(match.group(1) or match.group(2))
+        text = text[match.end():]
+    return items
+
 
 ###########################
 # FILE READ/WRITE HELPERS #
@@ -164,7 +184,8 @@ def run_model(Model_Class: Type[Model],
     """
 
     # Parse criteria string to generate list of criteria to evaluate
-    criteria = sorted(list({c for c in criteria_string if c.isdigit()}))
+    #criteria = sorted(list({c for c in criteria_string if c.isdigit()}))
+    criteria = parse_criteria(criteria_string)
     if len(criteria) == 0:
         return
     
@@ -173,8 +194,10 @@ def run_model(Model_Class: Type[Model],
         df = pd.read_csv(os.path.join(out_directory, "evaluation.csv"), dtype=str)
     except:
         df = pd.read_csv(gold_path, dtype=str)
+
         # Initialize auto columns
-        auto_cols = [f"auto {i}" for i in range(1, 6)]
+        max_criteria = max([int(c) for c in criteria])
+        auto_cols = [f"auto {i}" for i in range(1, max_criteria + 1)]
         for col in auto_cols:
             df[col] = None
 
