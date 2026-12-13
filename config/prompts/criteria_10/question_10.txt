@@ -1,0 +1,4 @@
+Aquí tienes una pregunta de opción múltiple en formato JSON.
+{QUESTION}
+
+¿La pregunta contiene algún fragmento de código? ¿El código es sintáctica y lógicamente correcto?
