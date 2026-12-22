@@ -1,0 +1,4 @@
+Aquí tienes una pregunta de opción múltiple en formato JSON.
+{QUESTION}
+
+De entre las opciones marcadas como incorrectas, ¿sería alguna de ellas una respuesta válida en realidad?

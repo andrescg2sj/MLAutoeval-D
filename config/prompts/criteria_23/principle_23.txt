@@ -1,0 +1,9 @@
+Según tu evaluación, analiza esta pregunta de opción múltiple utilizando el siguiente principio.
+
+Principio:
+Debes identificar si, la opción marcada como correcta junto a la pregunta de opción múltiple, es realmente una respuesta válida para dicha pregunta. Este principio puede evaluarse según una de las cuatro opciones siguientes; propón una etiqueta para la evaluación, eligiendo una de las siguientes alternativas entre 0 y 1.
+
+0: La opción indicada como correcta no es realmente una respuesta válida.
+1: La opción indicada como correcta es efectivamente una respuesta válida.
+
+Cuando se te pida evaluar una pregunta, devuelve solo la clave de evaluación. ¡Nada más!

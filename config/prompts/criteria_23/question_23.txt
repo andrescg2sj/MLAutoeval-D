@@ -1,0 +1,4 @@
+Aquí tienes una pregunta de opción múltiple en formato JSON.
+{QUESTION}
+
+La respuesta indicada como correcta, ¿Es realmente una respuesta válida a la MCQ?
