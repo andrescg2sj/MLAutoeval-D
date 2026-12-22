@@ -21,6 +21,9 @@ Aninditha Ramesh, Arav Agarwal, Jacob Arthur Doughty, Ketan Ramaneti, Jaromir Sa
 
 - Extended criteria numbering. The original system allowed defining ten different criteria, identified by a single digit in the command-line parameters. This modification allows specifying any number (enclosed in parentheses).
 - Additional criteria in Spanish. `criteria_6`, ... ,`criteria_10` (in `config/prompts`) are the Spanish translations of `criteria_1`, ..., `criteria_5`.
+- `criteria_22`, `criteria_23`: used subcriteria optimization technique.
+
+Visit our [project website](https://langproc.learninglab.es/) for more information.
 
 ## File Structure
 
