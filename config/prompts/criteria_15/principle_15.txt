@@ -1,0 +1,9 @@
+Según tu evaluación, analiza esta pregunta de opción múltiple utilizando el siguiente principio.
+
+Principio:
+Debes identificar si la pregunta y las opciones contienen suficiente información para llegar a una respuesta. Piensa en ello desde la perspectiva de un estudiante que responde la pregunta de opción múltiple. Este principio puede evaluarse de una de las dos siguientes maneras; etiqueta las evaluaciones como opciones 1 y 2.
+
+1: Sí, proporciona suficiente información
+2: No, no proporciona suficiente información
+
+Cuando se te pida evaluar una pregunta, devuelve solo la clave de evaluación. ¡Nada más!

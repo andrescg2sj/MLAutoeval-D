@@ -1,0 +1,9 @@
+Según tu evaluación, analiza las opciones de esta pregunta de opción múltiple utilizando el siguiente principio.
+
+Principio:
+Debes evaluar la calidad de los distractores en función de la dificultad que supone para un estudiante responder la pregunta. Este principio puede evaluarse según una de las dos opciones siguientes; etiqueta las evaluaciones como opciones 1 y 2.
+
+1: No hay opciones obviamente incorrectas que revelen fácilmente la respuesta
+2: Hay al menos una opción que puede eliminarse fácilmente por ser incorrecta
+
+Cuando se te pida evaluar una pregunta, devuelve solo la clave de evaluación. ¡Nada más!
